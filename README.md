@@ -27,6 +27,6 @@ Enter those published URLs in App Store Connect under the app version's **Suppor
 
 ## Before publishing
 
-- Verify that the support email `johanklizador@gmail.com` is correct and monitored.
+- Verify that the support email `johanlizador@hotmail.com` is correct and monitored.
 - Read the privacy policy against the exact release build and revise it if the app adds analytics, ads, cloud services, accounts, or other data collection.
 - Open the published pages on both a phone and a desktop browser.
